@@ -1,0 +1,22 @@
+<?php $exp = 1806695544; $val = array (
+  'domain' => NULL,
+  'plural-forms' => 'nplurals=2; plural=n != 1;',
+  'messages' => 
+  array (
+    '' => 
+    array (
+      'plugins.reports.counter.description' => 'COUNTER plaginlari <a href="http://www.projectcounter.org"> COUNTER standarti </a> yordamida jurnal faoliyati to\'g\'risidagi hisobotlarni yaratishga imkon beradi. Ushbu hisobotlar o\'z-o\'zidan jurnalni COUNTER-ga mos kelmaydi. Jurnalni ushbu standartga mos kelishi uchun, COUNTER loyihasi saytidagi talablarni ko\'rib chiqing.',
+      'plugins.reports.counter' => 'COUNTER hisobotlari',
+      'plugins.reports.counter.release' => 'COUNTER chiqarilishi',
+      'plugins.reports.counter.error.badParameters' => 'Noto\'g\'ri hisobot parametrlari.',
+      'plugins.reports.counter.error.badRequest' => 'Hisobot so‘rovi noto‘g‘ri.',
+      'plugins.reports.counter.error.noResults' => 'Ushbu hisobot uchun hech qanday natija topilmadi.',
+      'plugins.reports.counter.error.noXML' => 'Natijalarni XML formatida formatlab bo\'lmadi.',
+      'plugins.reports.counter.1a.name' => 'COUNTER JR1 (R3) hisoboti',
+      'plugins.reports.counter.1a.description' => 'COUNTER Journal Report 1 (R3): Oy va jurnal bo\'yicha to\'liq matnli maqolalarni so\'raydi',
+      'plugins.reports.counter.allCustomers' => 'Barcha mijozlar',
+      'plugins.reports.counter.ar1.title' => 'Maqola hisoboti 1',
+      'plugins.reports.counter.jr1.title' => 'Jurnal hisoboti 1',
+    ),
+  ),
+);

@@ -1,0 +1,20 @@
+<?php $exp = 1806695544; $val = array (
+  'domain' => NULL,
+  'plural-forms' => 'nplurals=2; plural=n != 1;',
+  'messages' => 
+  array (
+    '' => 
+    array (
+      'plugins.block.subscription.displayName' => 'Obuna bo\'limi',
+      'plugins.block.subscription.description' => 'Ushbu plagin yon paneldagi obuna ma\'lumotlarini taqdim etadi.',
+      'plugins.block.subscription.blockTitle' => 'Obuna',
+      'plugins.block.subscription.expires' => 'Tugaydi',
+      'plugins.block.subscription.providedBy' => '{$institutionName} tomonidan ruxsat berilgan',
+      'plugins.block.subscription.comingFromIP' => '{$ip}dan kirilgan',
+      'plugins.block.subscription.about' => 'Obunalar',
+      'plugins.block.subscription.loginToVerifySubscription' => 'Faqat obunachi resurslariga kirish uchun tizimga kiring.',
+      'plugins.block.subscription.subscriptionRequired' => 'Ba\'zi manbalarga kirish uchun obuna talab qilinadi.',
+      'plugins.block.subscription.subscriptionRequired.learnMore' => 'Batafsil ma\'lumot',
+    ),
+  ),
+);

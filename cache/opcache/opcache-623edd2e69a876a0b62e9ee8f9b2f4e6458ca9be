@@ -1,0 +1,14 @@
+<?php $exp = 1806695544; $val = array (
+  'domain' => NULL,
+  'plural-forms' => NULL,
+  'messages' => 
+  array (
+    '' => 
+    array (
+      'plugins.block.browse' => 'Просмотреть',
+      'plugins.block.browse.displayName' => 'Блок «Просмотр»',
+      'plugins.block.browse.description' => 'Этот модуль добавляет инструменты просмотра на боковую панель.',
+      'plugins.block.browse.category' => 'Категории',
+    ),
+  ),
+);

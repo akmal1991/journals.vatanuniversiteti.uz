@@ -1,0 +1,13 @@
+<?php $exp = 1806695544; $val = array (
+  'domain' => NULL,
+  'plural-forms' => 'nplurals=2; plural=n != 1;',
+  'messages' => 
+  array (
+    '' => 
+    array (
+      'plugins.block.information.displayName' => 'Ma\'lumot Bloki',
+      'plugins.block.information.description' => 'Ushbu plagin yon paneldagi ma\'lumotlar havolasini taqdim etadi.',
+      'plugins.block.information.link' => 'Ma\'lumot',
+    ),
+  ),
+);

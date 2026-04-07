@@ -1,0 +1,47 @@
+<?php $exp = 1806695544; $val = array (
+  'domain' => NULL,
+  'plural-forms' => 'nplurals=2; plural=n != 1;',
+  'messages' => 
+  array (
+    '' => 
+    array (
+      'plugins.importexport.users.displayName' => 'Foydalanuvchilar XML plagini',
+      'plugins.importexport.users.description' => 'Foydalanuvchilarni import va eksport qilish',
+      'plugins.importexport.users.cliUsage' => 'Foydalanish: {$ scriptName} {$ pluginName} [buyruq] ...
+Buyruqlar:
+import [xmlFileName] [journal_path]
+eksport qilish [xmlFileName] [journal_path]
+eksport qilish [xmlFileName] [journal_path] [userId1] [userId2] ...
+',
+      'plugins.importexport.users.cliUsage.examples' => '
+Misollar:
+MyImportFile.xml -dan foydalanuvchilarni myJournal -ga import qiling:
+{$ scriptName} {$ pluginName} import myImportFile.xml myJournal
+
+MyJournal -dan barcha foydalanuvchilarni eksport qilish:
+{$ scriptName} {$ pluginName} myExportFile.xml myJournal -ni eksport qiling
+
+Foydalanuvchilarning identifikatori bilan ko\'rsatilgan eksport:
+{$ scriptName} {$ pluginName} eksport qilish myExportFile.xml myJournal 1 2
+',
+      'plugins.importexport.users.import.importUsers' => 'Foydalanuvchilarni import qilish',
+      'plugins.importexport.users.import.instructions' => 'Ushbu jurnalga import qilish uchun foydalanuvchi ma\'lumotlarini o\'z ichiga olgan XML ma\'lumotlar faylini tanlang. Bu fayl formati haqida batafsil ma\'lumot olish uchun jurnal yordamiga qarang. <br/> <br /> E\'tibor bering, agar import qilingan faylda tizimda allaqachon mavjud bo\'lgan foydalanuvchi nomlari yoki elektron pochta manzillari bo\'lsa, o\'sha foydalanuvchilar uchun foydalanuvchi ma\'lumotlari import qilinmaydi. va yaratiladigan har qanday yangi rollar mavjud foydalanuvchilarga yuklanadi.',
+      'plugins.importexport.users.import.dataFile' => 'Foydalanuvchi ma\'lumotlari fayli',
+      'plugins.importexport.users.import.sendNotify' => 'Har bir import qilingan foydalanuvchiga foydalanuvchi nomi va parolini o\'z ichiga olgan elektron pochta xabarini yuboring.',
+      'plugins.importexport.users.import.continueOnError' => 'Agar xato bo\'lsa, boshqa foydalanuvchilarni import qilishni davom ettiring.',
+      'plugins.importexport.users.import.usersWereImported' => 'Quyidagi foydalanuvchilar tizimga muvaffaqiyatli import qilindi',
+      'plugins.importexport.users.import.errorsOccurred' => 'Import paytida xatolar yuz berdi',
+      'plugins.importexport.users.import.confirmUsers' => 'Bu tizimga import qilmoqchi bo\'lgan foydalanuvchilar ekanligini tasdiqlang',
+      'plugins.importexport.users.import.warning' => 'Ogohlantirish',
+      'plugins.importexport.users.import.encryptionMismatch' => '{$ ImportHash} bilan xesh qilingan parollarni ishlatib bo\'lmaydi; OJS {$ ojsHash} dan foydalanishga sozlangan. Agar davom etsangiz, import qilingan foydalanuvchilar parollarini tiklashingiz kerak bo\'ladi.',
+      'plugins.importexport.users.unknownPress' => '"{$ JournalPath}" noma\'lum jurnal yo\'li ko\'rsatildi.',
+      'plugins.importexport.users.export.exportUsers' => 'Foydalanuvchilarni eksport qilish',
+      'plugins.importexport.users.export.exportByRole' => 'Rol bo\'yicha eksport qilish',
+      'plugins.importexport.users.export.exportAllUsers' => 'Hammasini eksport qilish',
+      'plugins.importexport.users.export.errorsOccurred' => 'Eksport paytida xatolar yuz berdi',
+      'plugins.importexport.users.importComplete' => 'Import muvaffaqiyatli yakunlandi. Foydalanuvchi nomlari va elektron pochta manzillari mavjud bo\'lmagan foydalanuvchilar, ular bilan birga kelgan foydalanuvchilar guruhlari import qilingan.',
+      'plugins.importexport.users.results' => 'Natijalar',
+      'plugins.importexport.users.uploadFile' => 'Davom etish uchun "Import" ostidagi faylni yuklang.',
+    ),
+  ),
+);

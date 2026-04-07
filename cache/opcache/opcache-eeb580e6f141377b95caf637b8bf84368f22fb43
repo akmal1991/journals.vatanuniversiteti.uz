@@ -1,0 +1,20 @@
+<?php $exp = 1806695544; $val = array (
+  'domain' => NULL,
+  'plural-forms' => 'nplurals=2; plural=n != 1;',
+  'messages' => 
+  array (
+    '' => 
+    array (
+      'plugins.paymethod.manual.displayName' => 'Qo\'lda to\'lovni to\'lash',
+      'plugins.paymethod.manual.description' => 'Menejer foydalanuvchining to\'lovi qabul qilinganligini qo\'lda yozib oladi (bu dasturdan tashqari).',
+      'plugins.paymethod.manual' => 'Qo\'lda to\'lovni to\'lash',
+      'plugins.paymethod.manual.settings' => 'Qo\'lda to\'lash bo\'yicha ko\'rsatmalar',
+      'plugins.paymethod.manual.sendNotificationOfPayment' => 'To\'lov haqida xabar yuboring',
+      'plugins.paymethod.manual.paymentNotification' => 'To\'lov haqida bildirishnoma',
+      'plugins.paymethod.manual.notificationSent' => 'To\'lov to\'g\'risida bildirishnoma yuborildi',
+      'plugins.paymethod.manual.purchase.title' => 'Sarlavha',
+      'plugins.paymethod.manual.purchase.fee' => 'Haq',
+      'plugins.paymethod.manual.manualPaymentNotify.name' => 'Qo\'lda to\'lov bildirishnomasi',
+    ),
+  ),
+);

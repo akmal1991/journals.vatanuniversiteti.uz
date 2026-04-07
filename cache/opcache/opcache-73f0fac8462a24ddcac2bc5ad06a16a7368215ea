@@ -1,0 +1,12 @@
+<?php $exp = 1806695544; $val = array (
+  'domain' => NULL,
+  'plural-forms' => 'nplurals=2; plural=n != 1;',
+  'messages' => 
+  array (
+    '' => 
+    array (
+      'plugins.block.languageToggle.displayName' => 'Til blokirovkasi',
+      'plugins.block.languageToggle.description' => 'Bu plagin yon paneldagi tilni o\'zgartirishni ta\'minlaydi.',
+    ),
+  ),
+);

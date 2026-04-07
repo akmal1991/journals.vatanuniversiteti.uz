@@ -1,0 +1,12 @@
+<?php $exp = 1806695544; $val = array (
+  'domain' => NULL,
+  'plural-forms' => 'nplurals=2; plural=n != 1;',
+  'messages' => 
+  array (
+    '' => 
+    array (
+      'plugins.OAIMetadata.rfc1807.displayName' => 'RFC1807 metadata formati',
+      'plugins.OAIMetadata.rfc1807.description' => 'Metadata tuzilmalari RFC1807 formatiga mos keladi.',
+    ),
+  ),
+);

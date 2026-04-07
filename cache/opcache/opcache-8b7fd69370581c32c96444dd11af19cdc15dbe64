@@ -1,0 +1,7 @@
+<?php $exp = 1806695178; $val = array (
+  'domain' => NULL,
+  'plural-forms' => NULL,
+  'messages' => 
+  array (
+  ),
+);

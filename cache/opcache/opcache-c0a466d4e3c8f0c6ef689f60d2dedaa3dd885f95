@@ -1,0 +1,53 @@
+<?php $exp = 1807010272; $val = array (
+  'domain' => NULL,
+  'plural-forms' => 'nplurals=2; plural=n != 1;',
+  'messages' => 
+  array (
+    '' => 
+    array (
+      'plugins.importexport.native.displayName' => 'Native XML plagini',
+      'plugins.importexport.native.description' => 'Maqola va sonlarni OJS ning ona tilidagi XML formatida import va eksport qilish.',
+      'plugins.importexport.native.import' => 'Import',
+      'plugins.importexport.native.import.instructions' => 'Import qilish uchun XML faylini yuklang',
+      'plugins.importexport.native.exportSubmissionsSelect' => 'Eksport qilinadigan maqolalarni tanlang',
+      'plugins.importexport.native.exportSubmissions' => 'Maqolalarni eksport qilish',
+      'plugins.importexport.native.exportIssues' => 'Eksport muammolari',
+      'plugins.importexport.native.results' => 'Natijalarni import qilish',
+      'plugins.inportexport.native.uploadFile' => 'Davom etish uchun "Import" ostidagi faylni yuklang.',
+      'plugins.importexport.native.importComplete' => 'Import muvaffaqiyatli yakunlandi. Quyidagi mahsulotlar import qilindi:',
+      'plugins.importexport.native.cliUsage' => 'Foydalanish: {$ scriptName} {$ pluginName} [buyruq] ...
+Buyruqlar:
+import [xmlFileName] [journal_path] [--user_name] ...
+[xmlFileName] [journal_path] maqolalarni [articleId1] [articleId2] eksport qilish ...
+[xmlFileName] [journal_path] maqolasini [articleId] eksport qilish
+[xmlFileName] [journal_path] sonlarini [issueId1] [issueId2] eksport qilish ...
+[xmlFileName] [journal_path] sonini [issueId] eksport qilish
+
+Ma\'lumotlarni import qilish uchun quyidagilarga qarab qo\'shimcha parametrlar talab qilinadi
+XML hujjatining ildiz tugunida.
+
+Agar ildiz tuguni <maqola> yoki <maqolalar> bo\'lsa, qo\'shimcha parametrlar talab qilinadi.
+Quyidagi formatlar qabul qilinadi:
+
+{$ scriptName} {$ pluginName} import [xmlFileName] [journal_path] [--user_name]
+muammo_id [muammoId] bo\'lim_id [bo\'limId]
+
+{$ scriptName} {$ pluginName} import [xmlFileName] [journal_path] [--user_name]
+muammo_id [muammoId] bo\'lim_ nomi [ism]
+
+{$ scriptName} {$ pluginName} import [xmlFileName] [journal_path]
+muammo_id [muammoId] bo\'lim_abbrev [qisqartma]
+',
+      'plugins.importexport.native.error.unknownSection' => 'Noma\'lum bo\'lim {$ param}',
+      'plugins.importexport.native.error.unknownUser' => 'Foydalanuvchi --user_name yoki -u buyrug\'i yordamida ta\'minlanishi kerak.',
+      'plugins.importexport.native.import.error.sectionTitleMismatch' => '"{$ IssueTitle}" sonidagi "{$ section1Title}" bo\'limi va "{$ section2Title}" bo\'limi jurnalning boshqa bo\'limlariga mos keldi.',
+      'plugins.importexport.native.import.error.sectionTitleMatch' => '"{$ IssueTitle}" sonidagi "{$ sectionTitle}" bo\'limi mavjud jurnal bo\'limiga to\'g\'ri keldi, lekin bu bo\'limning boshqa nomi mavjud jurnal bo\'limining boshqa sarlavhasi bilan mos kelmadi.',
+      'plugins.importexport.native.import.error.sectionAbbrevMismatch' => '"{$ IssueTitle}" nashrining "{$ section1Abbrev}" bo\'limi qisqartmasi va "{$ section2Abbrev}" bo\'limining qisqartmasi jurnalning boshqa bo\'limlariga to\'g\'ri keldi.',
+      'plugins.importexport.native.import.error.sectionAbbrevMatch' => '"{$ IssueTitle}" sonidagi "{$ sectionAbbrev}" bo\'limi qisqartmasi mavjud jurnal bo\'limiga to\'g\'ri keldi, lekin bu bo\'limning boshqa qisqartmasi mavjud jurnal bo\'limining boshqa qisqartmasi bilan mos kelmaydi.',
+      'plugins.importexport.native.import.error.issueIdentificationMatch' => '"{$ IssueIdentification}" berilgan identifikatorga hech yoki bir nechta muammo mos kelmaydi.',
+      'plugins.importexport.native.import.error.issueIdentificationDuplicate' => 'Id $ {$ issueId} bilan mavjud muammo "{$ issueIdentification}" berilgan identifikatoriga mos keladi. Bu masala o\'zgartirilmaydi, lekin maqolalar qo\'shiladi.',
+      'plugins.importexport.native.import.error.issueIdentificationMissing' => '"{$ ArticleTitle}" maqolasida muammoni aniqlash elementi yo\'q.',
+      'plugins.importexport.native.import.error.publishedDateMissing' => '"{$ ArticleTitle}" maqolasi son ichida, lekin e\'lon qilingan sanasi yo\'q.',
+    ),
+  ),
+);

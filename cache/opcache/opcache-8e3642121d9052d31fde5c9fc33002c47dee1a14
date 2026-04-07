@@ -1,0 +1,19 @@
+<?php $exp = 1806695544; $val = array (
+  'domain' => NULL,
+  'plural-forms' => 'nplurals=2; plural=n != 1;',
+  'messages' => 
+  array (
+    '' => 
+    array (
+      'plugins.paymethod.paypal.displayName' => 'Paypal uchun to\'lov',
+      'plugins.paymethod.paypal.description' => 'To\'lovlar PayPal xizmati yordamida amalga oshiriladi.',
+      'plugins.paymethod.paypal' => 'Paypal uchun to\'lov',
+      'plugins.paymethod.paypal.settings' => 'Paypal to\'lov sozlamalari',
+      'plugins.paymethod.paypal.settings.testMode' => 'Sinov rejimi',
+      'plugins.paymethod.paypal.settings.accountName' => 'Hisob nomi',
+      'plugins.paymethod.paypal.settings.clientId' => 'Mijoz identifikatori',
+      'plugins.paymethod.paypal.settings.secret' => 'Yashirin',
+      'plugins.paymethod.paypal.error' => 'Tranzaksiyada xatolik yuz berdi. Tafsilotlar uchun jurnal menejeriga murojaat qiling.',
+    ),
+  ),
+);

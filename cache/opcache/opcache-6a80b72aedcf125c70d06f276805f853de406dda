@@ -1,0 +1,14 @@
+<?php $exp = 1806695544; $val = array (
+  'domain' => NULL,
+  'plural-forms' => 'nplurals=2; plural=n != 1;',
+  'messages' => 
+  array (
+    '' => 
+    array (
+      'plugins.reports.subscriptions.displayName' => 'Obuna bo\'yicha hisobot moduli',
+      'plugins.reports.subscriptions.description' => 'Obuna ro\'yxati va ular haqidagi ma\'lumotlarni o\'z ichiga olgan CSV hisobotini amalga oshiradi.',
+      'plugins.reports.subscriptions.institutionMailingAddress' => 'Tashkilotning pochta manzili',
+      'plugins.reports.subscriptions.ipRanges' => 'IP-manzillar oralig\'i',
+    ),
+  ),
+);

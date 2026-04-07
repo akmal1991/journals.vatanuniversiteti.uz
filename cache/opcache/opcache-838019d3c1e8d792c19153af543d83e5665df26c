@@ -1,0 +1,12 @@
+<?php $exp = 1806695544; $val = array (
+  'domain' => NULL,
+  'plural-forms' => 'nplurals=2; plural=n != 1;',
+  'messages' => 
+  array (
+    '' => 
+    array (
+      'plugins.OAIMetadata.marcxml.displayName' => 'MARC21 metadata formati',
+      'plugins.OAIMetadata.marcxml.description' => 'Metadata tuzilmalari MARC21 formatiga mos keladi.',
+    ),
+  ),
+);

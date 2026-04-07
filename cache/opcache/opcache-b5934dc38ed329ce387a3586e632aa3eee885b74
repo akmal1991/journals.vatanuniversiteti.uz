@@ -1,0 +1,14 @@
+<?php $exp = 1806695544; $val = array (
+  'domain' => NULL,
+  'plural-forms' => 'nplurals=2; plural=n != 1;',
+  'messages' => 
+  array (
+    '' => 
+    array (
+      'plugins.gateways.resolver.displayName' => 'Resolver plagin',
+      'plugins.gateways.resolver.description' => 'Bu plagin iqtibos ma\'lumotlariga asoslangan masalalar va maqolalarni hal qiladi.',
+      'plugins.gateways.resolver.errors.errorMessage' => 'Belgilangan iqtibos ma\'lumotlaridan foydalangan holda bitta ob\'ektni hal qilib bo\'lmadi. Iltimos, iqtibos ma\'lumotlari keng qamrovli ekanligiga ishonch hosil qiling va bu OJSni tarqatuvchi tashkilotga tegishli.',
+      'plugins.gateways.resolver.exportHoldings' => 'Eksport xoldinglari',
+    ),
+  ),
+);

@@ -1,0 +1,19 @@
+<?php $exp = 1806695544; $val = array (
+  'domain' => NULL,
+  'plural-forms' => 'nplurals=2; plural=n != 1;',
+  'messages' => 
+  array (
+    '' => 
+    array (
+      'emails.manualPaymentNotification.subject' => 'Qo\'lda to\'lov to\'g\'risida bildirishnoma',
+      'emails.manualPaymentNotification.body' => '{$contextName} jurnali va foydalanuvchi {$senderName} (foydalanuvchi nomi &quot;{$senderUsername}&quot;) uchun qoʻlda toʻlov amalga oshirilishi kerak.<br />
+<br />
+Toʻlanadigan element &quot;{$paymentName}&quot;.<br />
+Narxi {$paymentAmount} ({$paymentCurrencyCode}).<br />
+<br />
+Ushbu xat Open Journal Systems’ning Manual Payment plagini tomonidan yaratilgan.',
+      'emails.manualPaymentNotification.description' => 'Ushbu elektron pochta shabloni qo\'lda to\'lov talab qilinganligi haqida jurnal menejeriga xabar berish uchun ishlatiladi.',
+      'emailTemplate.variable.manualPaymentPlugin.senderUsername' => 'To\'lovni amalga oshirgan foydalanuvchining foydalanuvchi nomi',
+    ),
+  ),
+);

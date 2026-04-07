@@ -1,0 +1,13 @@
+<?php $exp = 1806695544; $val = array (
+  'domain' => NULL,
+  'plural-forms' => 'nplurals=2; plural=n != 1;',
+  'messages' => 
+  array (
+    '' => 
+    array (
+      'plugins.block.makeSubmission.displayName' => '“So‘rov yuborish” bloki',
+      'plugins.block.makeSubmission.description' => 'Ushbu plagin “So\'rov yuborish” havolasi bilan yon panel blokini taqdim etadi.',
+      'plugins.block.makeSubmission.linkLabel' => 'So\'rov yuborish',
+    ),
+  ),
+);

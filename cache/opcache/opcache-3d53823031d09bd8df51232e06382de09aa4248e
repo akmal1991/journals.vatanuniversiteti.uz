@@ -1,0 +1,23 @@
+<?php $exp = 1807010272; $val = array (
+  'domain' => NULL,
+  'plural-forms' => 'nplurals=2; plural=n != 1;',
+  'messages' => 
+  array (
+    '' => 
+    array (
+      'plugins.importexport.doaj.displayName' => 'DOAJ eksport plagini',
+      'plugins.importexport.doaj.description' => 'DOAJ uchun eksport jurnali.',
+      'plugins.importexport.doaj.export.contact' => 'Qo\'shish uchun DOAJ bilan bog\'laning',
+      'plugins.importexport.doaj.registrationIntro' => 'Agar siz OJS ichidagi maqolalarni ro\'yxatdan o\'tkazmoqchi bo\'lsangiz, DOAJ API kalitini kiriting. Aks holda, siz hali ham DOAJ XML formatiga eksport qila olasiz, lekin maqolalaringizni DOJda OJS ichida ro\'yxatdan o\'tkaza olmaysiz.',
+      'plugins.importexport.doaj.settings.form.apiKey' => 'DOAJ API kaliti',
+      'plugins.importexport.doaj.settings.form.apiKey.description' => 'Siz API kalitingizni DOAJ foydalanuvchi sahifasida topasiz.',
+      'plugins.importexport.doaj.settings.form.automaticRegistration.description' => 'OJS maqolalarni DOAJga avtomatik tarzda joylashtiradi. Shuni esda tutingki, bu nashrdan so\'ng uni qayta ishlashga biroz vaqt ketishi mumkin (masalan, cronjob konfiguratsiyangizga bog\'liq). Siz ro\'yxatdan o\'tmagan barcha maqolalarni tekshirishingiz mumkin.',
+      'plugins.importexport.doaj.settings.form.testMode.description' => 'Ro\'yxatdan o\'tish uchun DOAJ test API (sinov muhiti) dan foydalaning. Iltimos, ishlab chiqarish uchun ushbu variantni olib tashlashni unutmang.',
+      'plugins.importexport.doaj.senderTask.name' => 'DOAJ avtomatik ro\'yxatga olish vazifasi',
+      'plugins.importexport.doaj.register.error.mdsError' => 'Depozit muvaffaqiyatli bo\'lmadi! DOAJ API xatoni qaytardi: \'{$ param}\'.',
+      'plugins.importexport.doaj.cliUsage' => 'Foydalanish:
+{$ scriptName} {$ pluginName} eksport qilish [xmlFileName] [journal_path] maqolalar objectId1 [objectId2] ...
+',
+    ),
+  ),
+);
