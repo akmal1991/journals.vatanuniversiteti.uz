@@ -3,3 +3,6 @@ node_modules
 vendor
 /storage
 ojsdata/usageStats/IPGeoDB.mmdb
+ojsdata/
+cache/
+*.mmdb
