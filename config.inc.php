@@ -29,7 +29,7 @@
 installed = On
 
 ; The canonical URL to the OJS installation (excluding the trailing slash)
-base_url = "https://journals.umft-official.uz"
+base_url = "https://journals.vatanuniversiteti.uz"
 
 ; Enable strict mode. This will more aggressively cause errors/warnings when
 ; deprecated behaviour exists in the codebase.
@@ -103,7 +103,7 @@ restful_urls = Off
 ; An empty string indicates that all hosts should be trusted (not recommended!)
 ; Example:
 ; allowed_hosts = '["myjournal.tld", "anotherjournal.tld", "mylibrary.tld"]'
-allowed_hosts = "[\"journals.umft-official.uz\"]"
+allowed_hosts = "[\"journals.vatanuniversiteti.uz\"]"
 
 ; Allow the X_FORWARDED_FOR header to override the REMOTE_ADDR as the source IP
 ; Set this to "On" if you are behind a reverse proxy and you control the
@@ -219,7 +219,7 @@ connection_charset = utf8
 ; Complete path to directory to store uploaded files
 ; (This directory should not be directly web-accessible)
 ; Windows users should use forward slashes
-files_dir = "/www/wwwroot/journals.umft-official.uz/ojsdata"
+files_dir = "/www/wwwroot/journals.vatanuniversiteti.uz/ojsdata"
 
 ; Path to the directory to store public uploaded files
 ; (This directory should be web-accessible and the specified path
@@ -404,7 +404,7 @@ oai = On
 
 ; OAI Repository identifier. This setting forms part of OAI-PMH record IDs.
 ; Changing this setting may affect existing clients and is not recommended.
-repository_id = "ojs2.journals.umft-official.uz"
+repository_id = "ojs2.journals.vatanuniversiteti.uz"
 
 ; Maximum number of records per request to serve via OAI
 oai_max_records = 100

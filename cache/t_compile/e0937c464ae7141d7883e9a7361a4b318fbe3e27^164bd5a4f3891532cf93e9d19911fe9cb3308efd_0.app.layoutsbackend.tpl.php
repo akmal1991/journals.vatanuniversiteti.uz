@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.3.1, created on 2026-04-06 09:23:31
+/* Smarty version 4.3.1, created on 2026-05-01 17:12:55
   from 'app:layoutsbackend.tpl' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.3.1',
-  'unifunc' => 'content_69d33543539404_14569841',
+  'unifunc' => 'content_69f498c72063b0_29419268',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '164bd5a4f3891532cf93e9d19911fe9cb3308efd' => 
     array (
       0 => 'app:layoutsbackend.tpl',
-      1 => 1763774521,
+      1 => 1775648781,
       2 => 'app',
     ),
   ),
@@ -22,7 +22,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
     'app:common/loadingContainer.tpl' => 1,
   ),
 ),false)) {
-function content_69d33543539404_14569841 (Smarty_Internal_Template $_smarty_tpl) {
+function content_69f498c72063b0_29419268 (Smarty_Internal_Template $_smarty_tpl) {
 $_smarty_tpl->_checkPlugins(array(0=>array('file'=>'/www/wwwroot/journals.umft-official.uz/lib/pkp/lib/vendor/smarty/smarty/libs/plugins/modifier.replace.php','function'=>'smarty_modifier_replace',),1=>array('file'=>'/www/wwwroot/journals.umft-official.uz/lib/pkp/lib/vendor/smarty/smarty/libs/plugins/modifier.count.php','function'=>'smarty_modifier_count',),));
 $_smarty_tpl->_loadInheritance();
 $_smarty_tpl->inheritance->init($_smarty_tpl, false);
@@ -222,7 +222,7 @@ $_smarty_tpl->smarty->ext->_foreach->restore($_smarty_tpl, 1);?>
 
 		<div class="app__body">
 			<?php 
-$_smarty_tpl->inheritance->instanceBlock($_smarty_tpl, 'Block_163426405269d33543527af3_32241803', "menu");
+$_smarty_tpl->inheritance->instanceBlock($_smarty_tpl, 'Block_132415781669f498c71f96f4_93905718', "menu");
 ?>
 
 
@@ -230,12 +230,12 @@ $_smarty_tpl->inheritance->instanceBlock($_smarty_tpl, 'Block_163426405269d33543
 				<div class="app__page width<?php if ($_smarty_tpl->tpl_vars['pageWidth']->value) {?> width--<?php echo $_smarty_tpl->tpl_vars['pageWidth']->value;
 }?>">
 					<?php 
-$_smarty_tpl->inheritance->instanceBlock($_smarty_tpl, 'Block_79332384269d33543529034_66599770', "breadcrumbs");
+$_smarty_tpl->inheritance->instanceBlock($_smarty_tpl, 'Block_191677427669f498c71fba33_50005058', "breadcrumbs");
 ?>
 
 
 					<?php 
-$_smarty_tpl->inheritance->instanceBlock($_smarty_tpl, 'Block_158947971869d33543533bc6_68411944', "page");
+$_smarty_tpl->inheritance->instanceBlock($_smarty_tpl, 'Block_199913739269f498c7201c69_36493111', "page");
 ?>
 
 
@@ -327,12 +327,12 @@ $_smarty_tpl->inheritance->instanceBlock($_smarty_tpl, 'Block_158947971869d33543
 </html>
 <?php }
 /* {block "menu"} */
-class Block_163426405269d33543527af3_32241803 extends Smarty_Internal_Block
+class Block_132415781669f498c71f96f4_93905718 extends Smarty_Internal_Block
 {
 public $subBlocks = array (
   'menu' => 
   array (
-    0 => 'Block_163426405269d33543527af3_32241803',
+    0 => 'Block_132415781669f498c71f96f4_93905718',
   ),
 );
 public function callBlock(Smarty_Internal_Template $_smarty_tpl) {
@@ -363,12 +363,12 @@ public function callBlock(Smarty_Internal_Template $_smarty_tpl) {
 }
 /* {/block "menu"} */
 /* {block "breadcrumbs"} */
-class Block_79332384269d33543529034_66599770 extends Smarty_Internal_Block
+class Block_191677427669f498c71fba33_50005058 extends Smarty_Internal_Block
 {
 public $subBlocks = array (
   'breadcrumbs' => 
   array (
-    0 => 'Block_79332384269d33543529034_66599770',
+    0 => 'Block_191677427669f498c71fba33_50005058',
   ),
 );
 public function callBlock(Smarty_Internal_Template $_smarty_tpl) {
@@ -425,12 +425,12 @@ $_smarty_tpl->smarty->ext->_foreach->restore($_smarty_tpl, 1);?>
 }
 /* {/block "breadcrumbs"} */
 /* {block "page"} */
-class Block_158947971869d33543533bc6_68411944 extends Smarty_Internal_Block
+class Block_199913739269f498c7201c69_36493111 extends Smarty_Internal_Block
 {
 public $subBlocks = array (
   'page' => 
   array (
-    0 => 'Block_158947971869d33543533bc6_68411944',
+    0 => 'Block_199913739269f498c7201c69_36493111',
   ),
 );
 public function callBlock(Smarty_Internal_Template $_smarty_tpl) {

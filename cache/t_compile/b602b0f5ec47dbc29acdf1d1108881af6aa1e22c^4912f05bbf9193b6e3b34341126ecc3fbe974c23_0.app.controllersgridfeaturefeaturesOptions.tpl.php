@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.3.1, created on 2026-04-06 09:23:34
+/* Smarty version 4.3.1, created on 2026-05-01 17:12:45
   from 'app:controllersgridfeaturefeaturesOptions.tpl' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.3.1',
-  'unifunc' => 'content_69d335464a4bf5_08278944',
+  'unifunc' => 'content_69f498bd346e84_62149766',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '4912f05bbf9193b6e3b34341126ecc3fbe974c23' => 
     array (
       0 => 'app:controllersgridfeaturefeaturesOptions.tpl',
-      1 => 1763774521,
+      1 => 1775648781,
       2 => 'app',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_69d335464a4bf5_08278944 (Smarty_Internal_Template $_smarty_tpl) {
+function content_69f498bd346e84_62149766 (Smarty_Internal_Template $_smarty_tpl) {
 ?>{
 	<?php
 $_from = $_smarty_tpl->smarty->ext->_foreach->init($_smarty_tpl, $_smarty_tpl->tpl_vars['features']->value, 'feature', false, NULL, 'features', array (

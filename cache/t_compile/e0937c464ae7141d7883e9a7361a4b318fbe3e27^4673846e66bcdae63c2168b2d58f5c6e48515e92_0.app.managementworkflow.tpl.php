@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.3.1, created on 2026-04-06 09:23:31
+/* Smarty version 4.3.1, created on 2026-05-01 17:12:55
   from 'app:managementworkflow.tpl' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.3.1',
-  'unifunc' => 'content_69d335432dee40_58850601',
+  'unifunc' => 'content_69f498c71ce434_95612388',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '4673846e66bcdae63c2168b2d58f5c6e48515e92' => 
     array (
       0 => 'app:managementworkflow.tpl',
-      1 => 1763774521,
+      1 => 1775648781,
       2 => 'app',
     ),
   ),
@@ -20,25 +20,25 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_69d335432dee40_58850601 (Smarty_Internal_Template $_smarty_tpl) {
+function content_69f498c71ce434_95612388 (Smarty_Internal_Template $_smarty_tpl) {
 $_smarty_tpl->_loadInheritance();
 $_smarty_tpl->inheritance->init($_smarty_tpl, true);
 ?>
 
 
 <?php 
-$_smarty_tpl->inheritance->instanceBlock($_smarty_tpl, 'Block_88362314269d335431f1423_32041421', "page");
+$_smarty_tpl->inheritance->instanceBlock($_smarty_tpl, 'Block_179292737369f498c71bd4f0_53250430', "page");
 ?>
 
 <?php $_smarty_tpl->inheritance->endChild($_smarty_tpl, "layouts/backend.tpl");
 }
 /* {block "page"} */
-class Block_88362314269d335431f1423_32041421 extends Smarty_Internal_Block
+class Block_179292737369f498c71bd4f0_53250430 extends Smarty_Internal_Block
 {
 public $subBlocks = array (
   'page' => 
   array (
-    0 => 'Block_88362314269d335431f1423_32041421',
+    0 => 'Block_179292737369f498c71bd4f0_53250430',
   ),
 );
 public function callBlock(Smarty_Internal_Template $_smarty_tpl) {

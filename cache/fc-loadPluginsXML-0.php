@@ -3863,6 +3863,20 @@
 			<certification type="official" />
 			<description>Maintenance release for OJS/OMP/OPS 3.3.0</description>
 		</release>
+		<release date="2026-04-09" version="1.4.0.0" md5="7b9b08c53249c3eebc3e70134425bac1">
+			<package>https://github.com/pkp/customLocale/releases/download/v1_4_0-0/customLocale-v1_4_0-0.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<compatibility application="omp">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<compatibility application="ops">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<certification type="official" />
+			<description>Compatibility release for OJS/OMP/OPS 3.5.0</description>
+		</release>
 	</plugin>
 	<plugin category="generic" product="jatsTemplate">
 		<name locale="en">JATS Template Plugin</name>
@@ -9432,8 +9446,8 @@
 			<certification type="partner" />
 			<description>PHP 8 compatibility</description>
 		</release>
-		<release date="2024-12-19" version="1.3.0.0" md5="a7592653436eb151444052d2e1a3487f">
-			<package>https://github.com/ulsdevteam/pkp-akismet/releases/download/v1.3.0-0/akismet-v1.3.0.0.tar.gz</package>
+		<release date="2026-04-27" version="1.3.0.1" md5="e1cce53ad41eebee5599eaa3385315dc">
+			<package>https://github.com/ulsdevteam/pkp-akismet/releases/download/v1.3.0.1/akismet-v1.3.0.1.tar.gz</package>
 			<compatibility application="ojs2">
 				<version>~3.4.0.0</version>
 			</compatibility>
@@ -15693,6 +15707,25 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<certification type="official"/>
 			<description>Initial public release for OJS 3.3.0-x.</description>
 		</release>
+		<release date="2026-04-07" version="1.0.1.1" md5="07165f09fbb9f11d533c9ad324b2c701">
+			<package>https://github.com/pkp/pflPlugin/releases/download/v1_0_1-1/pflPlugin-v1_0_1-1.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.3.0.0</version>
+				<version>3.3.0.1</version>
+				<version>3.3.0.2</version>
+				<version>3.3.0.3</version>
+				<version>3.3.0.4</version>
+				<version>3.3.0.5</version>
+				<version>3.3.0.6</version>
+				<version>3.3.0.7</version>
+				<version>3.3.0.8</version>
+				<version>3.3.0.9</version>
+				<version>3.3.0.10</version>
+				<version>~3.3.0.0</version>
+			</compatibility>
+			<certification type="official"/>
+			<description>Initial public release for OJS 3.3.0-x.</description>
+		</release>
 		<release date="2025-10-20" version="1.1.1.0" md5="23cccdb07c53365b853baedde1f05dce">
 			<package>https://github.com/pkp/pflPlugin/releases/download/v1_1_1-0/pflPlugin-v1_1_1-0.tar.gz</package>
 			<compatibility application="ojs2">
@@ -15725,6 +15758,14 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<certification type="official"/>
 			<description>Bugfix release for OJS 3.4.0-x.</description>
 		</release>
+		<release date="2026-04-07" version="1.1.1.4" md5="055ee8702f1906b8c27c2b3efa26c808">
+			<package>https://github.com/pkp/pflPlugin/releases/download/v1_1_1-4/pflPlugin-v1_1_1-4.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.4.0.0</version>
+			</compatibility>
+			<certification type="official"/>
+			<description>Bugfix release for OJS 3.4.0-x.</description>
+		</release>
 		<release date="2025-10-20" version="1.2.1.0" md5="ade30bcc331d1b12c87fd7a784a98164">
 			<package>https://github.com/pkp/pflPlugin/releases/download/v1_2_1-0/pflPlugin-v1_2_1-0.tar.gz</package>
 			<compatibility application="ojs2">
@@ -15751,6 +15792,14 @@ the registration of DOIs with mEDRA.</p>]]></description>
 		</release>
 		<release date="2026-01-23" version="1.2.1.3" md5="95c0da152dc2cf933fd14915e2b9f8b9">
 			<package>https://github.com/pkp/pflPlugin/releases/download/v1_2_1-3/pflPlugin-v1_2_1-3.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<certification type="official"/>
+			<description>Bugfix release for OJS 3.5.0-x.</description>
+		</release>
+		<release date="2026-04-07" version="1.2.1.4" md5="ee38f1740b7e94dafb653f406b22ed1f">
+			<package>https://github.com/pkp/pflPlugin/releases/download/v1_2_1-4/pflPlugin-v1_2_1-4.tar.gz</package>
 			<compatibility application="ojs2">
 				<version>~3.5.0.0</version>
 			</compatibility>

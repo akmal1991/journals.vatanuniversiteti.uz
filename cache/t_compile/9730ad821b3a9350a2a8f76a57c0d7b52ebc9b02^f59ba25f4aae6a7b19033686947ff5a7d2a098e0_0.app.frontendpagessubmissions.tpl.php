@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.3.1, created on 2026-04-06 16:31:54
+/* Smarty version 4.3.1, created on 2026-04-17 13:11:04
   from 'app:frontendpagessubmissions.tpl' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.3.1',
-  'unifunc' => 'content_69d399aae865f3_12936114',
+  'unifunc' => 'content_69e1eb1888ecb0_91820695',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     'f59ba25f4aae6a7b19033686947ff5a7d2a098e0' => 
     array (
       0 => 'app:frontendpagessubmissions.tpl',
-      1 => 1763774448,
+      1 => 1775648781,
       2 => 'app',
     ),
   ),
@@ -21,7 +21,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
     'core:frontend/pages/submissions.tpl' => 1,
   ),
 ),false)) {
-function content_69d399aae865f3_12936114 (Smarty_Internal_Template $_smarty_tpl) {
+function content_69e1eb1888ecb0_91820695 (Smarty_Internal_Template $_smarty_tpl) {
 $_smarty_tpl->smarty->ext->_capture->open($_smarty_tpl, 'default', "submissionChecklistAfterContent", null);?>
     <?php
 $_from = $_smarty_tpl->smarty->ext->_foreach->init($_smarty_tpl, $_smarty_tpl->tpl_vars['sections']->value, 'section');

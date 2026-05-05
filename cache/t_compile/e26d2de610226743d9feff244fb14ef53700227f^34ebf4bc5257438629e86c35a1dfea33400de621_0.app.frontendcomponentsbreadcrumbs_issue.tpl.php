@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.3.1, created on 2026-04-06 16:32:03
+/* Smarty version 4.3.1, created on 2026-04-08 17:52:11
   from 'app:frontendcomponentsbreadcrumbs_issue.tpl' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.3.1',
-  'unifunc' => 'content_69d399b3495e62_63191711',
+  'unifunc' => 'content_69d64f7b17f092_79479441',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '34ebf4bc5257438629e86c35a1dfea33400de621' => 
     array (
       0 => 'app:frontendcomponentsbreadcrumbs_issue.tpl',
-      1 => 1763774448,
+      1 => 1775648781,
       2 => 'app',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_69d399b3495e62_63191711 (Smarty_Internal_Template $_smarty_tpl) {
+function content_69d64f7b17f092_79479441 (Smarty_Internal_Template $_smarty_tpl) {
 ?>
 <nav class="cmp_breadcrumbs" role="navigation" aria-label="<?php echo call_user_func_array( $_smarty_tpl->smarty->registered_plugins[Smarty::PLUGIN_FUNCTION]['translate'][0], array( array('key'=>"navigation.breadcrumbLabel"),$_smarty_tpl ) );?>
 ">

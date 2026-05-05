@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.3.1, created on 2026-04-06 09:23:34
+/* Smarty version 4.3.1, created on 2026-05-01 17:12:50
   from 'app:controllersgridgridCell.tpl' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.3.1',
-  'unifunc' => 'content_69d3354641a1a2_30388581',
+  'unifunc' => 'content_69f498c23b4507_52308529',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '9c21c2c8343ac7bc03f5ced212a192438a7e111c' => 
     array (
       0 => 'app:controllersgridgridCell.tpl',
-      1 => 1763774521,
+      1 => 1775648781,
       2 => 'app',
     ),
   ),
@@ -21,7 +21,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
     'app:controllers/grid/gridCellContents.tpl' => 1,
   ),
 ),false)) {
-function content_69d3354641a1a2_30388581 (Smarty_Internal_Template $_smarty_tpl) {
+function content_69f498c23b4507_52308529 (Smarty_Internal_Template $_smarty_tpl) {
 if ($_smarty_tpl->tpl_vars['id']->value) {?>
 	<?php $_smarty_tpl->_assignInScope('cellId', call_user_func_array($_smarty_tpl->registered_plugins[ 'modifier' ][ 'concat' ][ 0 ], array( "cell-",$_smarty_tpl->tpl_vars['id']->value )));
 } else { ?>

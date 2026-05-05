@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.3.1, created on 2026-04-06 16:16:58
+/* Smarty version 4.3.1, created on 2026-05-01 17:12:50
   from 'app:controllersgridpluginspluginGalleryGridFilter.tpl' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.3.1',
-  'unifunc' => 'content_69d3962acfa2c9_71592216',
+  'unifunc' => 'content_69f498c2372af9_91207462',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '6bd2369a43ae2b02e9e61c286a4c1873ae7e1037' => 
     array (
       0 => 'app:controllersgridpluginspluginGalleryGridFilter.tpl',
-      1 => 1763774521,
+      1 => 1775648781,
       2 => 'app',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_69d3962acfa2c9_71592216 (Smarty_Internal_Template $_smarty_tpl) {
+function content_69f498c2372af9_91207462 (Smarty_Internal_Template $_smarty_tpl) {
 echo '<script'; ?>
 >
 	// Attach the form handler to the form.

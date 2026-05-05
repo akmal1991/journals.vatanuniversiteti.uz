@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.3.1, created on 2026-04-06 09:23:34
+/* Smarty version 4.3.1, created on 2026-05-01 17:12:45
   from 'app:linkActionlinkActionOptions.tpl' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.3.1',
-  'unifunc' => 'content_69d335465c1f84_62323494',
+  'unifunc' => 'content_69f498bd367759_31731842',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '4f065f79ce9f12ef974cd073de14c3fdb7589018' => 
     array (
       0 => 'app:linkActionlinkActionOptions.tpl',
-      1 => 1763774521,
+      1 => 1775648781,
       2 => 'app',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_69d335465c1f84_62323494 (Smarty_Internal_Template $_smarty_tpl) {
+function content_69f498bd367759_31731842 (Smarty_Internal_Template $_smarty_tpl) {
 ?>
 {
 	<?php if ($_smarty_tpl->tpl_vars['selfActivate']->value) {?>

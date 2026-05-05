@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.3.1, created on 2026-04-06 16:31:54
+/* Smarty version 4.3.1, created on 2026-04-17 13:11:04
   from 'app:frontendcomponentseditLink.tpl' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.3.1',
-  'unifunc' => 'content_69d399aaeea832_51048892',
+  'unifunc' => 'content_69e1eb18975198_77400630',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     'e3c52a8a644dae8ad3689fcdc7091f2c0eae2ce2' => 
     array (
       0 => 'app:frontendcomponentseditLink.tpl',
-      1 => 1763774521,
+      1 => 1775648781,
       2 => 'app',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_69d399aaeea832_51048892 (Smarty_Internal_Template $_smarty_tpl) {
+function content_69e1eb18975198_77400630 (Smarty_Internal_Template $_smarty_tpl) {
 if (in_array(\PKP\security\Role::ROLE_ID_MANAGER,(array) $_smarty_tpl->tpl_vars['userRoles']->value)) {?>
 
 		<?php if ($_smarty_tpl->tpl_vars['sectionTitleKey']->value) {?>

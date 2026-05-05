@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.3.1, created on 2026-04-06 09:25:29
+/* Smarty version 4.3.1, created on 2026-05-01 17:12:50
   from 'app:linkActionbuttonGenericLinkAction.tpl' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.3.1',
-  'unifunc' => 'content_69d335b934cbf7_33160850',
+  'unifunc' => 'content_69f498c247b2f9_95215114',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '48aefe358abe19ab5f30987fe6c0d9e634657e38' => 
     array (
       0 => 'app:linkActionbuttonGenericLinkAction.tpl',
-      1 => 1763774521,
+      1 => 1775648781,
       2 => 'app',
     ),
   ),
@@ -21,7 +21,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
     'app:linkAction/linkActionOptions.tpl' => 1,
   ),
 ),false)) {
-function content_69d335b934cbf7_33160850 (Smarty_Internal_Template $_smarty_tpl) {
+function content_69f498c247b2f9_95215114 (Smarty_Internal_Template $_smarty_tpl) {
 echo '<script'; ?>
 >
 	$(function() {

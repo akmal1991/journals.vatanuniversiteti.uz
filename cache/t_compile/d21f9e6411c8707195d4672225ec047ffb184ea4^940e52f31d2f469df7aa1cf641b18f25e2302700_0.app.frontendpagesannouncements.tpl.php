@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.3.1, created on 2026-04-06 09:26:06
+/* Smarty version 4.3.1, created on 2026-04-11 18:19:44
   from 'app:frontendpagesannouncements.tpl' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.3.1',
-  'unifunc' => 'content_69d335dec11ac1_58935618',
+  'unifunc' => 'content_69da4a707f8634_61093412',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '940e52f31d2f469df7aa1cf641b18f25e2302700' => 
     array (
       0 => 'app:frontendpagesannouncements.tpl',
-      1 => 1763774521,
+      1 => 1775648781,
       2 => 'app',
     ),
   ),
@@ -25,7 +25,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
     'app:frontend/components/footer.tpl' => 1,
   ),
 ),false)) {
-function content_69d335dec11ac1_58935618 (Smarty_Internal_Template $_smarty_tpl) {
+function content_69da4a707f8634_61093412 (Smarty_Internal_Template $_smarty_tpl) {
 $_smarty_tpl->_subTemplateRender("app:frontend/components/header.tpl", $_smarty_tpl->cache_id, $_smarty_tpl->compile_id, 0, $_smarty_tpl->cache_lifetime, array('pageTitle'=>"announcement.announcements"), 0, false);
 ?>
 

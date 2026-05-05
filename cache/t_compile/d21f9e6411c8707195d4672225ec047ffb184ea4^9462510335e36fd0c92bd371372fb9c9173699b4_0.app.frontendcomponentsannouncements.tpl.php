@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.3.1, created on 2026-04-06 09:26:06
+/* Smarty version 4.3.1, created on 2026-04-11 18:19:44
   from 'app:frontendcomponentsannouncements.tpl' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.3.1',
-  'unifunc' => 'content_69d335dec98ed9_75483055',
+  'unifunc' => 'content_69da4a7091c778_67006825',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '9462510335e36fd0c92bd371372fb9c9173699b4' => 
     array (
       0 => 'app:frontendcomponentsannouncements.tpl',
-      1 => 1763774521,
+      1 => 1775648781,
       2 => 'app',
     ),
   ),
@@ -21,7 +21,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
     'app:frontend/objects/announcement_summary.tpl' => 1,
   ),
 ),false)) {
-function content_69d335dec98ed9_75483055 (Smarty_Internal_Template $_smarty_tpl) {
+function content_69da4a7091c778_67006825 (Smarty_Internal_Template $_smarty_tpl) {
 ?>
 <ul class="cmp_announcements">
 	<?php

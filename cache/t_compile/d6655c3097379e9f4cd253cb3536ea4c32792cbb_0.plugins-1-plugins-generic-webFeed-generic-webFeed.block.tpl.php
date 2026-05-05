@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.3.1, created on 2026-04-06 09:25:43
+/* Smarty version 4.3.1, created on 2026-04-08 16:58:42
   from 'plugins-1-plugins-generic-webFeed-generic-webFeed:block.tpl' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.3.1',
-  'unifunc' => 'content_69d335c7659c29_86197879',
+  'unifunc' => 'content_69d642f21f3067_15207539',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     'd6655c3097379e9f4cd253cb3536ea4c32792cbb' => 
     array (
       0 => 'plugins-1-plugins-generic-webFeed-generic-webFeed:block.tpl',
-      1 => 1763774522,
+      1 => 1775648781,
       2 => 'plugins-1-plugins-generic-webFeed-generic-webFeed',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_69d335c7659c29_86197879 (Smarty_Internal_Template $_smarty_tpl) {
+function content_69d642f21f3067_15207539 (Smarty_Internal_Template $_smarty_tpl) {
 ?><div class="pkp_block block_web_feed">
 	<h2 class="title"><?php echo call_user_func_array( $_smarty_tpl->smarty->registered_plugins[Smarty::PLUGIN_FUNCTION]['translate'][0], array( array('key'=>"plugins.generic.webfeed.blockTitle"),$_smarty_tpl ) );?>
 </h2>

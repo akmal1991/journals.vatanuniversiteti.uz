@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.3.1, created on 2026-04-06 09:25:43
+/* Smarty version 4.3.1, created on 2026-04-08 16:58:42
   from 'app:frontendobjectsannouncements_list.tpl' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.3.1',
-  'unifunc' => 'content_69d335c7612df4_71432715',
+  'unifunc' => 'content_69d642f21d9898_23448291',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     'c0c5609a49a791a7db28b44f97e1567b1570aead' => 
     array (
       0 => 'app:frontendobjectsannouncements_list.tpl',
-      1 => 1763774521,
+      1 => 1775648781,
       2 => 'app',
     ),
   ),
@@ -21,7 +21,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
     'app:frontend/objects/announcement_summary.tpl' => 1,
   ),
 ),false)) {
-function content_69d335c7612df4_71432715 (Smarty_Internal_Template $_smarty_tpl) {
+function content_69d642f21d9898_23448291 (Smarty_Internal_Template $_smarty_tpl) {
 $_smarty_tpl->_checkPlugins(array(0=>array('file'=>'/www/wwwroot/journals.umft-official.uz/lib/pkp/lib/vendor/smarty/smarty/libs/plugins/modifier.count.php','function'=>'smarty_modifier_count',),));
 ?>
 

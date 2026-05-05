@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.3.1, created on 2026-04-06 16:32:03
+/* Smarty version 4.3.1, created on 2026-04-08 17:52:11
   from 'app:frontendcomponentsnotification.tpl' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.3.1',
-  'unifunc' => 'content_69d399b34aae53_32361491',
+  'unifunc' => 'content_69d64f7b182720_89385295',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '959cdfb9c139350b3e526eb67ae0136140909d66' => 
     array (
       0 => 'app:frontendcomponentsnotification.tpl',
-      1 => 1763774448,
+      1 => 1775648781,
       2 => 'app',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_69d399b34aae53_32361491 (Smarty_Internal_Template $_smarty_tpl) {
+function content_69d64f7b182720_89385295 (Smarty_Internal_Template $_smarty_tpl) {
 $_smarty_tpl->_checkPlugins(array(0=>array('file'=>'/www/wwwroot/journals.umft-official.uz/lib/pkp/lib/vendor/smarty/smarty/libs/plugins/modifier.replace.php','function'=>'smarty_modifier_replace',),));
 ?>
 <div class="cmp_notification <?php echo smarty_modifier_replace(call_user_func_array($_smarty_tpl->registered_plugins[ 'modifier' ][ 'escape' ][ 0 ], array( $_smarty_tpl->tpl_vars['type']->value )),' ','_');?>

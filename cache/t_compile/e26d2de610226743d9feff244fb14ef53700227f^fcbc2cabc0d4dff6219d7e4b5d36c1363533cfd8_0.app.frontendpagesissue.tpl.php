@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.3.1, created on 2026-04-06 16:32:03
+/* Smarty version 4.3.1, created on 2026-04-08 17:52:11
   from 'app:frontendpagesissue.tpl' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.3.1',
-  'unifunc' => 'content_69d399b345b829_51273448',
+  'unifunc' => 'content_69d64f7b155902_23050858',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     'fcbc2cabc0d4dff6219d7e4b5d36c1363533cfd8' => 
     array (
       0 => 'app:frontendpagesissue.tpl',
-      1 => 1763774448,
+      1 => 1775648781,
       2 => 'app',
     ),
   ),
@@ -25,7 +25,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
     'app:frontend/components/footer.tpl' => 1,
   ),
 ),false)) {
-function content_69d399b345b829_51273448 (Smarty_Internal_Template $_smarty_tpl) {
+function content_69d64f7b155902_23050858 (Smarty_Internal_Template $_smarty_tpl) {
 $_smarty_tpl->_subTemplateRender("app:frontend/components/header.tpl", $_smarty_tpl->cache_id, $_smarty_tpl->compile_id, 0, $_smarty_tpl->cache_lifetime, array('pageTitleTranslated'=>$_smarty_tpl->tpl_vars['issueIdentification']->value), 0, false);
 ?>
 
